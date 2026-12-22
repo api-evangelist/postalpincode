@@ -66,7 +66,7 @@
 
 API for getting Pincode details in India
 
-**Areas:** Public APIs · Postal · Postal Codes
+**Areas:** Public APIs · Postal · Postal Codes · India · Lookup
 
 ## PostalPinCode on APIs.io
 
@@ -76,20 +76,31 @@ Everything profiled for PostalPinCode is published on APIs.io rather than in thi
 
 - [PostalPinCode](https://apis.io/apis/postalpincode/postalpincode/) — API for getting Pincode details in India
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [PostalPinCode Domain Security](https://apis.io/security/postalpincode/postalpincode-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](http://www.postalpincode.in/Api-Details)
+- [Website](https://www.postalpincode.in/)
+- [Support](http://www.postalpincode.in/Help)
 - [Blog](http://www.postalpincode.in/blog/)
 
 ## API Evangelist rating
 
-**Kin Score 4.8** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 4.0** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 46.4 |
+| Discoverability | 39.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
@@ -119,6 +130,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
